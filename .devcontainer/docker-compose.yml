@@ -1,0 +1,8 @@
+services:
+  dev:
+    image: mcr.microsoft.com/devcontainers/rust:2-1-trixie
+    volumes:
+      - ..:/workspace:cached
+      - $HOME/.ssh/:/home/vscode/.ssh/
+    # Overrides default command so things don't shut down after the process ends.
+    command: sleep infinity
